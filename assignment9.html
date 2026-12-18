@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+            background-color:lightgray;
+            justify-items: center;
+            align-content:center ;
+        }
+        .margin{
+            width: 80%;
+            height: 80%;
+            background-color: yellow;
+        }
+        .padding{
+            width: 85%;
+            height: 80%;
+            border: 50px solid brown;
+            margin: 25px 0px 0px 50px;
+            color: white;
+
+        }
+        .content1{
+            width: 100%;
+            height: 100%;
+            background-color: blue;
+            border: 50px solid yellow;
+            justify-items: center;
+            align-content: center;
+            text-align: center;
+            color: black;
+            
+        }
+        p{
+            font-family:Arial, Helvetica, sans-serif;
+            color: black;
+            text-transform: capitalize;
+        }
+        .contenttop{
+            position: absolute;
+            top: 20px;
+        }
+        .contentbottom{
+            position: absolute;
+            bottom: 20px;
+        }
+        .contentmargin{
+            position: relative;
+            left: 50px;
+            top: 6.5%;
+        }
+        .contentborder{
+            position: absolute;
+            top: 25%;
+        }
+        .contentleft{
+            position: absolute;
+            top: 45%;
+            left: 20px;
+        }
+        .contentright{
+            position: absolute;
+            top: 45%;
+            right: 15px;
+        }
+        .contentpadding{
+            position: absolute;
+            top: 34%;
+            left: 28%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class=" contenttop "><B>TOP</B></p>
+        <p class="contentbottom"><B>BOTTOM</B></p>
+        <p class="contentleft"><B>LEFT</B></p> 
+        <p class="contentright"><B>RIGHT</B></p> 
+        <div class="margin">
+            <P class="contentmargin"><B>MARGIN</B></P> 
+            <div class="padding">
+                  <p class="contentborder"><b>BORDER</b></p> 
+                 <p class="contentpadding"><B>PADDING</B></p> 
+                <div class="content1">
+                     <p class="content"> <B>CONTENT</B></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
